@@ -1,5 +1,3 @@
-# AWS-VPC-MODULE
-
 # AWS VPC Terraform Module
 
 This Terraform module provisions an AWS Virtual Private Cloud (VPC) with public and private subnets, internet/NAT gateways, and associated route tables.  
@@ -26,7 +24,7 @@ It is designed to be reusable and customizable for different networking needs.
 
 ```hcl
 module "vpc" {
-  source = "./modules/vpc"
+  source = "git::https://github.com/rjones18/AWS-VPC-MODULE.git?ref=v1.0"
 
   # VPC settings
   vpc_name    = "my-vpc"

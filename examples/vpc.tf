@@ -1,5 +1,5 @@
 module "vpc" {
-  source = "../"
+  source = "git::https://github.com/rjones18/AWS-VPC-MODULE.git?ref=v1.0"
 
   vpc_cidr = "10.0.0.0/16"
 
