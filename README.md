@@ -1,5 +1,3 @@
-# AWS-VPC-MODULE
-
 # AWS VPC Terraform Module
 
 This Terraform module provisions an AWS Virtual Private Cloud (VPC) with public and private subnets, internet/NAT gateways, and associated route tables.  
